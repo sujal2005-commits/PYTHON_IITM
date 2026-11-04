@@ -1,0 +1,5 @@
+print("Hello","What's your name:")
+n=str(input())
+print("where do you live?")
+p=str(input())
+print("Hello",n,"what's whether in",p)

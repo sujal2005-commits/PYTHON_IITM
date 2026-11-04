@@ -1,0 +1,15 @@
+x='pytHoN sTrIng mEthOdS'
+#lower()
+print(x.lower())
+#upper()
+print(x.upper())
+#capitalize()
+print(x.capitalize())
+#title()
+print(x.title())
+#swapcase()
+print(x.swapcase())
+#islower()
+#isupper()
+#istitle()
+#these three upper methods gives boolean results.
