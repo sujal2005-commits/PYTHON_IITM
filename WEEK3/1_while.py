@@ -20,3 +20,10 @@ while(year!=1947):
     print("You got this wrong. Enter once again.")
     year=int(input())
 print("wow.. you got it right.1947")
+
+
+
+
+
+
+
