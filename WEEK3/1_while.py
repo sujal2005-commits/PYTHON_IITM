@@ -11,10 +11,10 @@ else:
         print("ya you got it right")
     else:
         print("errr... u failed in even your second attempt")
-'''
+
     # I would like to write a piece of code, which lets the
     #user attempt as many times as he wants.
-    #The code will end, only when it gets the right answer.
+    #The code will end, only when it gets the right answer.'''
 
 while(year!=1947):
     print("You got this wrong. Enter once again.")
