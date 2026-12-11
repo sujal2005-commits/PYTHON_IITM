@@ -3,6 +3,8 @@ print(l)
 l.append("sudarshan")
 l.append("India")
 l.append(2.71)
+l.insert(11,5)
+#insert add elements at the specified index of the list.
 print(l)
 #in command is used to check if an element is present in the list or not
 print(5 in l)
